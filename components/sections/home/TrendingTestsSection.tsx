@@ -145,7 +145,7 @@ export default function TrendingTestsSection() {
         {/* ── Slider ── */}
         <div
           ref={sliderRef}
-          className="scroll-hide flex gap-4 overflow-x-auto pb-2"
+          className="scroll-hide flex gap-4 overflow-x-auto pb-2 pt-2"
           style={{ scrollSnapType: 'x mandatory' }}
         >
           {filtered.map(test => (
@@ -275,7 +275,7 @@ export default function TrendingTestsSection() {
         {/* View All */}
         <div className="mt-8 text-center">
           <a
-            href="/mock-tests"
+            href="/live-tests"
             className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-2.5 text-sm font-bold text-slate-600 shadow-sm transition-all hover:border-amber-300 hover:bg-amber-50 hover:text-amber-700"
           >
             View All Test Series

@@ -223,7 +223,7 @@ export default function Header() {
         {/* ── CTA + Hamburger ───────────────────── */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexShrink: 0 }}>
           <a
-            href="https://app.prepbanker.com/register"
+            href="https://app.prepgrind.com/register"
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -332,7 +332,7 @@ export default function Header() {
             </div>
           ))}
           <a
-            href="https://app.prepbanker.com/register"
+            href="https://app.prepgrind.com/register"
             target="_blank"
             rel="noopener noreferrer"
             style={{
